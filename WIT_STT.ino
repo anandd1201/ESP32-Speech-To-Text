@@ -11,9 +11,9 @@
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
 
 // WiFi + Wit.ai
-const char* ssid = "Semicon ACT";
-const char* password = "cracksen1605";
-const char* service_access_token = "K7JD47VIBQLN47HNPJQHUIQUPWMXFO4I"; 
+const char* ssid = "your_ssid";
+const char* password = "your_password";
+const char* service_access_token = "your_service_access_token"; 
 
 // I2S Pins
 #define I2S_WS 25
